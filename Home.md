@@ -1,1 +1,5 @@
-Welcome to the wiki!
+Welcome to ColmagiCraft!
+
+# What are We?
+
+ur mom
